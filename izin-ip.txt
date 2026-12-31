@@ -1,0 +1,4 @@
+# Daftar IP yang diizinkan install VPS Panel
+# Satu IP per baris. Baris diawali # adalah komentar.
+# Contoh:
+# 203.0.113.10
