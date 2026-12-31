@@ -2,3 +2,4 @@
 # Satu IP per baris. Baris diawali # adalah komentar.
 # Contoh:
 # 203.0.113.10
+165.22.102.224
